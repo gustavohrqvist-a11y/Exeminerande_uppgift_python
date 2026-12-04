@@ -1,0 +1,19 @@
+
+# API framework
+fastapi
+
+# ASGI server
+uvicorn[standard]
+
+# Data validation and schemas
+pydantic
+
+# Testing
+pytest
+httpx
+
+# Environment variables
+python-dotenv
+
+
+run python -m uvicorn src.main:app --reload , to start virtual environment
