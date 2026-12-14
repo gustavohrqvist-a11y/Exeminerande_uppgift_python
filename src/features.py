@@ -89,20 +89,19 @@ def extract_features(url):
 
     return features
 
-
 # Testar funktionerna med olika URL:er
 # 1. Vanlig HTTPS-adress
-print(extract_features("https://www.google.com"))
+#print(extract_features("https://www.google.com"))
 
 # 2. HTTP-adress med flera subdomäner
-print(extract_features("http://mail.shop.example.com"))
+#print(extract_features("http://mail.shop.example.com"))
 
 # 3. IP-adress istället för domännamn
-print(extract_features("https://192.168.1.1/login"))
+#print(extract_features("https://192.168.1.1/login"))
 
 # 4. URL med @, bindestreck och flera punkter
-print(extract_features("http://secure-login.example-site.com@fake.com"))
+#print(extract_features("http://secure-login.example-site.com@fake.com"))
 
 # 5. Domän med Punycode
-print(extract_features("https://xn--80ak6aa92e.com"))
+#print(extract_features("https://xn--80ak6aa92e.com"))
 
